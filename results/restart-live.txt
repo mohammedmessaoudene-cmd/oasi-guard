@@ -1,0 +1,5 @@
+build/guard first_effect_observed_then_stop
+build/guard new_process_set_old_id_refused_new_id_accepted
+build/classical first_effect_observed_then_stop
+build/classical new_process_set_old_id_refused_new_id_accepted
+LIVE_RESTART_PASS 2 arms; fixed epoch, host fsync, no physical cut; durable intent is not a receipt

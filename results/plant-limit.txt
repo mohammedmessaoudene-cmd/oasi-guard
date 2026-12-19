@@ -1,0 +1,7 @@
+build/guard one_common_cause_command limit None wrong_effects 1
+build/guard one_common_cause_command limit 1 wrong_effects 0
+build/guard legitimate_limit_edge accepted=1
+build/classical one_common_cause_command limit None wrong_effects 1
+build/classical one_common_cause_command limit 1 wrong_effects 0
+build/classical legitimate_limit_edge accepted=1
+SOFTWARE_PLANT_LIMIT_ONLY; no microcontroller, real measurement, or common-cause independence claim

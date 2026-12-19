@@ -1,0 +1,11 @@
+OASI Guard: license index
+=========================
+guard/ and reproduce.sh: AGPL-3.0-only.
+benchmarks/: Apache-2.0 for the separately executable harnesses and fixtures.
+docs/, results/, and research-history/: CC-BY-4.0 for original text and
+selected exports, to the extent copyright or similar rights apply.
+README.md and REPRODUCE.md: CC-BY-4.0.
+LICENSES/ contains the full corresponding license texts, without alteration.
+The Apache notice for a standalone benchmark does not relicense the guard
+or a binary that includes guard code. License files are not relicensed here.
+No grant to claim endorsement, certification or trademark ownership.

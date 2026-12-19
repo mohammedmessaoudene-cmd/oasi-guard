@@ -1,0 +1,15 @@
+{
+  "pairs": 500,
+  "guard_p50_ns": 31648.0,
+  "guard_p95_ns": 73481,
+  "guard_p99_ns": 115645,
+  "guard_max_ns": 11455852,
+  "direct_p50_ns": 13084.5,
+  "direct_p95_ns": 38263,
+  "direct_p99_ns": 77317,
+  "direct_max_ns": 3147289,
+  "paired_addon_median_ns": 19419.0,
+  "paired_addon_p95_ns": 51343,
+  "false_rejections": 0,
+  "scope": "guard includes sandboxed producer hop; baseline direct, timestamp at simulated effect"
+}

@@ -1,0 +1,9 @@
+before_claim: recovery=UNSEEN effects_before=0 effects_after_explicit=1
+torn_claim: recovery=QUARANTINE effects_before=0 effects_after_explicit=0
+after_claim: recovery=UNKNOWN effects_before=0 effects_after_explicit=0
+after_effect: recovery=UNKNOWN effects_before=1 effects_after_explicit=1
+torn_ack: recovery=QUARANTINE effects_before=1 effects_after_explicit=1
+after_ack: recovery=DONE effects_before=1 effects_after_explicit=1
+normal: recovery=DONE effects_before=1 effects_after_explicit=1
+corrupt: recovery=QUARANTINE effects_before=1 effects_after_explicit=1
+PASS cases=8 recovery_processes=16 explicit_retry_checks=8 automatic_replays=0

@@ -1,0 +1,13 @@
+/build/
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.su
+*.zip
+*.tar.gz
+.env
+.env.*
+*.pem
+*.key
+/build-first-public.txt
